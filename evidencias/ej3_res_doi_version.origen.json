@@ -1,0 +1,17 @@
+{
+  "clave": "ej3_res_doi_version",
+  "url_resolucion": "https://doi.org/10.5281/zenodo.23923079",
+  "destino_final": "https://zenodo.org/records/23923079",
+  "estado_final": 200,
+  "saltos": [
+    [
+      302,
+      "https://zenodo.org/doi/10.5281/zenodo.23923079"
+    ],
+    [
+      302,
+      "https://zenodo.org/records/23923079"
+    ]
+  ],
+  "guardada_utc": "2026-12-19T23:52:12.967297+00:00"
+}

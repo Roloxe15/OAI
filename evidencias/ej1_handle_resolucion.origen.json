@@ -1,0 +1,13 @@
+{
+  "clave": "ej1_handle_resolucion",
+  "url_resolucion": "https://hdl.handle.net/10261/1399",
+  "destino_final": "https://digital.csic.es/handle/10261/1399",
+  "estado_final": 200,
+  "saltos": [
+    [
+      302,
+      "https://digital.csic.es/handle/10261/1399"
+    ]
+  ],
+  "guardada_utc": "2026-12-19T23:51:57.811985+00:00"
+}

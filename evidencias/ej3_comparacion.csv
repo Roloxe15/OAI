@@ -1,0 +1,23 @@
+campo,REST (Zenodo API),OAI-PMH (oai_dc)
+Título,African penguins' behaviour is affected by motor boat airborne noise: an experimental study on wild penguins,"[""African penguins' behaviour is affected by motor boat airborne noise: an experimental study on wild penguins""]"
+Autores,"['Thiebault, Andréa']","['Thiebault, Andréa']"
+Afiliaciones de autores,['Centre National de la Recherche Scientifique'],- ausente -
+ORCID de autores,['0000-0001-9585-1083'],- ausente -
+Fecha de publicación,2026-11-03,['2026-11-03']
+Fecha creación/modificación registro,created=2026-11-04T09:29:05.256319+00:00 · updated=2026-11-04T09:29:05.513205+00:00,- ausente -
+Datestamp OAI (recolección),- ausente -,2026-11-04T09:29:05Z
+ID local,23923079,- ausente - (solo dentro de URL / identificador OAI)
+Identificador OAI,- ausente -,oai:zenodo.org:23923079
+DOI de versión,10.5281/zenodo.23923079,['https://doi.org/10.5281/zenodo.23923079']
+DOI de concepto,10.5281/zenodo.23923078,['https://doi.org/10.5281/zenodo.23923078']
+Versión,- ausente -,- ausente -
+Tipo de recurso,dataset,['info:eu-repo/semantics/other']
+Licencia,cc-by-4.0,"['info:eu-repo/semantics/openAccess', 'Creative Commons Attribution 4.0 International', 'https://creativecommons.org/licenses/by/4.0/legalcode']"
+Acceso,open,['info:eu-repo/semantics/openAccess']
+Relaciones,- ausente -,['https://doi.org/10.5281/zenodo.23923078']
+Palabras clave,- ausente -,- ausente -
+Editor,- ausente -,['Zenodo']
+"Ficheros (nombre, bytes)","[('DataTable_analysis2.csv', 2407), ('DataTable_analysis1.csv', 1751), ('DataTable_analysis3.csv', 19875)]",- ausente -
+Checksum de ficheros,"['md5:3e0d0386e2542fb739d9ac646bbda593', 'md5:a3f45c4988127afa19717bff6cc314f9', 'md5:eae0ef31dde9fc950c2d63ccec61ad02']",- ausente -
+Enlace de descarga,"['https://zenodo.org/api/records/23923079/files/DataTable_analysis2.csv/content', 'https://zenodo.org/api/records/23923079/files/DataTable_analysis1.csv/content', 'https://zenodo.org/api/records/23923079/files/DataTable_analysis3.csv/content']",- ausente -
+Formato (MIME),- ausente -,- ausente -

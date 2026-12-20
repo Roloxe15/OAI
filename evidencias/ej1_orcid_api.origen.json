@@ -1,0 +1,11 @@
+{
+  "clave": "ej1_orcid_api",
+  "url_solicitada": "https://pub.orcid.org/v3.0/0000-0002-1825-0097/person",
+  "url_final": "https://pub.orcid.org/v3.0/0000-0002-1825-0097/person",
+  "estado_http": 200,
+  "saltos": [],
+  "content_type": "application/json;charset=UTF-8",
+  "fecha_http": "Sat, 19 Dec 2026 23:51:56 GMT",
+  "guardada_utc": "2026-12-19T23:51:56.174565+00:00",
+  "origen": "peeticion en vivo"
+}

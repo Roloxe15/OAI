@@ -1,0 +1,10 @@
+{
+  "url": "https://zenodo.org/api/records/23923079/files/DataTable_analysis3.csv/content",
+  "estado_http": 200,
+  "content_type": "text/plain; charset=utf-8, text/plain; charset=utf-8",
+  "bytes_anunciados": 19875,
+  "bytes_reales": 19875,
+  "checksum_anunciado": "md5:eae0ef31dde9fc950c2d63ccec61ad02",
+  "checksum_calculado": "md5:eae0ef31dde9fc950c2d63ccec61ad02",
+  "guardada_utc": "2026-12-19T23:52:16.559872+00:00"
+}

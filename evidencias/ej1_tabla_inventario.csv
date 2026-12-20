@@ -1,0 +1,7 @@
+,tipo,identificador,agencia,url_resolucion,saltos,destino_final,estado_final,api,titulo_nombre,version
+0,Dataset (Dataset),10.5061/dryad.4xgxd25b5,DataCite,https://doi.org/10.5061/dryad.4xgxd25b5,1.0,https://datadryad.org/dataset/doi:10.5061/dryad.4xgxd25b5,200,https://api.datacite.org/dois/10.5061/dryad.4xgxd25b5,Magellanic penguin's onland trajectory data,3
+1,Software (Dataset),10.5281/zenodo.24592789,DataCite,https://doi.org/10.5281/zenodo.24592789,2.0,https://zenodo.org/records/24592789,200,https://api.datacite.org/dois/10.5281/zenodo.24592789,Magellanic penguin's onland trajectory data,3
+2,Artículo (journal-article),10.1038/s41586-020-2649-2,Crossref,https://doi.org/10.1038/s41586-020-2649-2,4.0,https://www.nature.com/articles/s41586-020-2649-2,200,https://api.crossref.org/works/10.1038/s41586-020-2649-2,,
+3,Persona (ORCID),0000-0002-1825-0097,ORCID,https://orcid.org/0000-0002-1825-0097,,,200,https://pub.orcid.org/v3.0/0000-0002-1825-0097/person,Josiah Carberry,
+4,Recurso del repositorio,10261/1399,Handle.Net,https://hdl.handle.net/10261/1399,1.0,https://digital.csic.es/handle/10261/1399,200,https://hdl.handle.net/api/handles/10261/1399 + OAI GetRecord,An analysis of the Sargasso Sea resource and the consequences for database composition,
+5,"Organización (ROR: funder, government)",02gfc7t72,ROR,https://api.ror.org/v2/organizations/02gfc7t72,0.0,https://api.ror.org/v2/organizations/02gfc7t72,406,,Consejo Superior de Investigaciones Científicas,

@@ -1,0 +1,11 @@
+{
+  "clave": "ej4_op3_dataset_0",
+  "url_solicitada": "https://api.gbif.org/v1/dataset/6ecf46f8-546b-40d2-80a3-8d72fb14d529",
+  "url_final": "https://api.gbif.org/v1/dataset/6ecf46f8-546b-40d2-80a3-8d72fb14d529",
+  "estado_http": 200,
+  "saltos": [],
+  "content_type": "application/json",
+  "fecha_http": "Sat, 19 Dec 2026 23:52:19 GMT",
+  "guardada_utc": "2026-12-19T23:52:19.146399+00:00",
+  "origen": "peeticion en vivo"
+}

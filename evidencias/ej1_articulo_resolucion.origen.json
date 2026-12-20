@@ -1,0 +1,25 @@
+{
+  "clave": "ej1_articulo_resolucion",
+  "url_resolucion": "https://doi.org/10.1038/s41586-020-2649-2",
+  "destino_final": "https://www.nature.com/articles/s41586-020-2649-2",
+  "estado_final": 200,
+  "saltos": [
+    [
+      302,
+      "https://www.nature.com/articles/s41586-020-2649-2"
+    ],
+    [
+      303,
+      "https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-020-2649-2"
+    ],
+    [
+      302,
+      "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-020-2649-2&code=6ce5b6f9-9d6a-423e-8a6d-1c245fe4db74"
+    ],
+    [
+      302,
+      "https://www.nature.com/articles/s41586-020-2649-2"
+    ]
+  ],
+  "guardada_utc": "2026-12-19T23:51:54.331136+00:00"
+}

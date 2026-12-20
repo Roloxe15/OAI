@@ -1,0 +1,11 @@
+{
+  "clave": "ej4_limite_pagina",
+  "url_solicitada": "https://api.gbif.org/v1/occurrence/search?taxonKey=2435261&limit=1000&offset=0",
+  "url_final": "https://api.gbif.org/v1/occurrence/search?taxonKey=2435261&limit=1000&offset=0",
+  "estado_http": 200,
+  "saltos": [],
+  "content_type": "application/json",
+  "fecha_http": "Sat, 19 Dec 2026 23:52:21 GMT",
+  "guardada_utc": "2026-12-19T23:52:22.821330+00:00",
+  "origen": "peeticion en vivo"
+}

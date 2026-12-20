@@ -1,0 +1,17 @@
+{
+  "clave": "ej1_software_resolucion",
+  "url_resolucion": "https://doi.org/10.5281/zenodo.24592789",
+  "destino_final": "https://zenodo.org/records/24592789",
+  "estado_final": 200,
+  "saltos": [
+    [
+      302,
+      "https://zenodo.org/doi/10.5281/zenodo.24592789"
+    ],
+    [
+      302,
+      "https://zenodo.org/records/24592789"
+    ]
+  ],
+  "guardada_utc": "2026-12-19T23:51:51.926420+00:00"
+}

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-stylesheet type="text/xsl" href="/static/oai2.xsl"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2026-12-19T23:52:08Z</responseDate>
+  <request verb="GetRecord" identifier="oai:zenodo.org:23923079" metadataPrefix="oai_dc">https://zenodo.org/oai2d</request>
+  <GetRecord>
+    <record>
+      <header>
+        <identifier>oai:zenodo.org:23923079</identifier>
+        <datestamp>2026-11-04T09:29:05Z</datestamp>
+        <setSpec>openaire_data</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:creator>Thiebault, Andréa</dc:creator>
+          <dc:date>2026-11-03</dc:date>
+          <dc:description>&amp;lt;h2&amp;gt;&amp;lt;strong&amp;gt;Data from: African penguins' behaviour is affected by motor boat airborne noise: an experimental study on wild penguins.&amp;lt;/strong&amp;gt;&amp;lt;/h2&amp;gt;
+&amp;lt;p&amp;gt;Article published in Science of the Total Environment.&amp;lt;/p&amp;gt;
+&amp;lt;h3&amp;gt;&amp;lt;strong&amp;gt;Abstract&amp;nbsp;&amp;lt;/strong&amp;gt;&amp;lt;/h3&amp;gt;
+&amp;lt;p class="MsoNormal"&amp;gt;Maritime traffic has expanded exponentially in recent decades, leading to a significant increase in marine noise pollution, a recognized threat to biodiversity. The African penguin (&amp;lt;em&amp;gt;Spheniscus demersus&amp;lt;/em&amp;gt;), now classified as Critically Endangered, has experienced a dramatic population decline, with fewer than 8,000 breeding pairs remaining as of 2025. Among the drivers of this decline, noise pollution is suspected to have played an important role, especially near breeding colonies.&amp;lt;/p&amp;gt;
+&amp;lt;p class="MsoNormal"&amp;gt;This study experimentally assessed the impact of motor boat airborne noise on the behaviour of African penguins at the Stony Point colony (South Africa). Playback experiments conducted on land near their colony exposed groups of penguins to three noise levels (low: 61-64&amp;nbsp;dB, medium: 67-70&amp;nbsp;dB, high: 73-76&amp;nbsp;dB re 20&amp;micro;Pa), simulating boats at varying distances. Results showed that all individuals reacted to the noise, primarily through increased vigilance at the expense of resting behaviours such as preening or standing. Individuals exposed to higher noise level showed stronger reaction to noise, including leaving the group. Although our experiments clearly under-estimated the full impact of marine noise pollution due to boat traffic (short duration of noise exposure, only airborne component of motor boat noise), our results show that noise exposure significantly altered the activity budget of this species, with potential physiological consequences.&amp;lt;/p&amp;gt;
+&amp;lt;p class="MsoNormal"&amp;gt;This study confirms experimentally the sensitivity of African penguins to airborne anthropogenic noise. These results emphasize the need to consider the implementation of noise mitigation measures into conservation plans for this species (e.g. limiting maritime traffic and boat speeds). The findings also suggest that noise impacts to the levels the birds were exposed to in this study can be temporary, offering an opportunity for rapid and effective conservation actions.&amp;lt;/p&amp;gt;
+&amp;lt;h3 class="MsoNormal"&amp;gt;&amp;lt;strong&amp;gt;Underlying data&amp;lt;/strong&amp;gt;&amp;lt;/h3&amp;gt;
+&amp;lt;p&amp;gt;Data file 01. "DataTable_analysis1.csv" (analysis 1: avoidance of the noise).&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Data file 02. "DataTable_analysis2.csv" (analysis 2: behavioural response to noise).&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Data file 03. "DataTable_analysis3.csv" (analysis 3: modification of the behaviour during and following noise exposure).&amp;lt;/p&amp;gt;</dc:description>
+          <dc:identifier>https://doi.org/10.5281/zenodo.23923079</dc:identifier>
+          <dc:identifier>oai:zenodo.org:23923079</dc:identifier>
+          <dc:publisher>Zenodo</dc:publisher>
+          <dc:relation>https://doi.org/10.5281/zenodo.23923078</dc:relation>
+          <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+          <dc:rights>Creative Commons Attribution 4.0 International</dc:rights>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/legalcode</dc:rights>
+          <dc:source>Science of the Total Environment, (2026-11-03)</dc:source>
+          <dc:title>African penguins' behaviour is affected by motor boat airborne noise: an experimental study on wild penguins</dc:title>
+          <dc:type>info:eu-repo/semantics/other</dc:type>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+  </GetRecord>
+</OAI-PMH>

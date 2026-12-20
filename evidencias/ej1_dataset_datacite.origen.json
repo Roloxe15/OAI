@@ -1,0 +1,11 @@
+{
+  "clave": "ej1_dataset_datacite",
+  "url_solicitada": "https://api.datacite.org/dois/10.5061/dryad.4xgxd25b5",
+  "url_final": "https://api.datacite.org/dois/10.5061/dryad.4xgxd25b5",
+  "estado_http": 200,
+  "saltos": [],
+  "content_type": "application/json; charset=utf-8",
+  "fecha_http": "Sat, 19 Dec 2026 23:51:50 GMT",
+  "guardada_utc": "2026-12-19T23:51:51.048773+00:00",
+  "origen": "peeticion en vivo"
+}

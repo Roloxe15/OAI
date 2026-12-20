@@ -1,0 +1,11 @@
+{
+  "clave": "ej4_op1_species_match",
+  "url_solicitada": "https://api.gbif.org/v1/species/match?name=Lynx+pardinus",
+  "url_final": "https://api.gbif.org/v1/species/match?name=Lynx+pardinus",
+  "estado_http": 200,
+  "saltos": [],
+  "content_type": "application/json",
+  "fecha_http": "Sat, 19 Dec 2026 23:52:17 GMT",
+  "guardada_utc": "2026-12-19T23:52:17.296788+00:00",
+  "origen": "peeticion en vivo"
+}

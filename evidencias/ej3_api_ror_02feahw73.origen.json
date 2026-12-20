@@ -1,0 +1,11 @@
+{
+  "clave": "ej3_api_ror_02feahw73",
+  "url_solicitada": "https://api.ror.org/v2/organizations/02feahw73",
+  "url_final": "https://api.ror.org/v2/organizations/02feahw73",
+  "estado_http": 200,
+  "saltos": [],
+  "content_type": "application/json",
+  "fecha_http": "Sat, 19 Dec 2026 23:52:10 GMT",
+  "guardada_utc": "2026-12-19T23:52:11.533325+00:00",
+  "origen": "peeticion en vivo"
+}

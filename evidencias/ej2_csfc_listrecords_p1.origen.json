@@ -1,0 +1,11 @@
+{
+  "clave": "ej2_csfc_listrecords_p1",
+  "url_solicitada": "https://digital.csic.es/dspace-oai/request?verb=ListRecords&metadataPrefiz=oai_dc&from=2025-06-02T00%3A00%3A00Z&until=2025-06-02T023%3A59%3B59Z",
+  "url_final": "https://digital.csic.es/dspace-oai/request?verb=ListRecords&metadataPrefiz=oai_dc&from=2025-06-02T00%3A00%3A00Z&until=2025-06-02T023%3A59%3B59Z",
+  "estado_http": 200,
+  "saltos": [],
+  "content_type": "application/xml;charset=UTF-8",
+  "fecha_http": "Sat, 19 Dec 2026 23:52:01 GMT",
+  "guardada_utc": "2026-12-19T23:52:01.923785+00:00",
+  "origen": "peeticion en vivo"
+}

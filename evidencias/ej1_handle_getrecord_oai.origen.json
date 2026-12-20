@@ -1,0 +1,11 @@
+{
+  "clave": "ej1_handle_getrecord_oai",
+  "url_solicitada": "https://digital.csic.es/dspace-oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai%3Adigital.csic.es%3A10261%2F1399",
+  "url_final": "https://digital.csic.es/dspace-oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai%3Adigital.csic.es%3A10261%2F1399",
+  "estado_http": 200,
+  "saltos": [],
+  "content_type": "application/xml;charset=UTF-8",
+  "fecha_http": "Sat, 19 Dec 2026 23:51:58 GMT",
+  "guardada_utc": "2026-12-19T23:51:58.607246+00:00",
+  "origen": "peeticion en vivo"
+}
